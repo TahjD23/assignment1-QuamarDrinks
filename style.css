@@ -1,0 +1,111 @@
+body {
+  background-color: #7e7e8e;
+  color: #f4f4f4;
+  text-align: center;
+}
+#menu-list li {
+  background: #F5F5DC;
+  padding: 12px;
+  margin: 8px auto;
+  border-radius: 6px;
+  width: 60%;
+}
+
+.hero {
+  color: #8B6F47;
+  padding: 40px 20px;
+}
+
+.night-mode {
+  background-color: #004C6A;
+  color: #f8f8f8;
+}
+#toggle-mode {
+  padding: 10px 20px;
+  background-color: #F7F7DC;
+  color: #222;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#show-special {
+  padding: 10px 20px;
+  background: #F5F5DC;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#daily-special {
+  margin-top: 15px;
+  font-style: sans-serif;
+}
+
+nav{
+  position: sticky;
+  top: 0;
+  background: #004C6A;
+  padding: 15px;
+}
+
+.profile-image {
+  width: 250px;
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,.25);
+}
+
+.card {
+  background: #F5F5DC;
+  color: #333;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+
+.card ul {
+  text-align: left;
+}
+
+.card li{
+  margin-bottom: 12px;
+}
+.nav-links{
+  display:flex;
+  justify-content: center;
+  gap:20px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover{
+  color:#F5F5DC;
+}
+
+.navbar {
+  background-color: #F5F5DC;
+  padding: 10px;
+  text-align: center;
+}
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
